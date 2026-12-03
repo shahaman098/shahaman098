@@ -1,18 +1,18 @@
 <!--
   Aman Kumar Sah
   GitHub: https://github.com/shahaman098
-  Portfolio: https://amankumarsah.com.np
+  Portfolio: https://amankumarsah.dev
   LinkedIn: https://www.linkedin.com/in/amansahcode/
 -->
 
 <div align="center">
-  <a href="https://amankumarsah.com.np">
+  <a href="https://amankumarsah.dev">
     <img src="./assets/profile-hero.svg" alt="Aman Kumar Sah - Software engineer for cloud, platform, and AI systems" width="100%" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://amankumarsah.com.np">Portfolio</a>
+  <a href="https://amankumarsah.dev">Portfolio</a>
   &nbsp;&bull;&nbsp;
   <a href="https://www.linkedin.com/in/amansahcode/">LinkedIn</a>
   &nbsp;&bull;&nbsp;
